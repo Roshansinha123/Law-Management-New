@@ -1,0 +1,33 @@
+{
+    "CASE REPORT": {
+      "Client Name": "John Doe",
+      "Case Number": "C12345",
+      "Legal Practice": "Family Law",
+      "Case Type": "Divorce",
+      "Opposing Party": "Jane Doe",
+      "Assigned Lawyer": "Sarah Johnson",
+      "Case Status": "Pending"
+    },
+    "CASE TIMELINE": {
+      "Filing Date": "2024-05-01",
+      "Total Hearings": 3,
+      "Last Hearing Date": "2024-06-15",
+      "Next Hearing Date": "2024-07-10"
+    },
+    "CASE PROGRESS": {
+      "Case Progress": "Evidence collection ongoing",
+      "Legal Comments": "Awaiting submission of financial documents",
+      "Court Appearance": "Scheduled for preliminary hearing"
+    },
+    "PAYMENT DETAILS": {
+      "Total Fee Agreed": 5000,
+      "Amount Paid": 3000,
+      "Pending Amount": 2000,
+      "Payment Agreement": "Installments over 3 months"
+    },
+    "ATTACHMENTS & EVIDENCE": [
+  "legal_notice_john_doe.pdf",
+  "property_documents_john_doe.pdf",
+  "witness_statements_john_doe.pdf"
+]
+}

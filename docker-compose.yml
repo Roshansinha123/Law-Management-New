@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ./lawManagementBackend
+      dockerfile: Dockerfile
+    container_name: law-backend
+    ports:
+      - "3700:3700"
+    volumes:
+      - ./lawManagementBackend:/app
+
+  frontend:
+    build:
+      context: ./lawManagementFrontend
+      dockerfile: Dockerfile
+    container_name: law-frontend
+    ports:
+      - "3800:3800"
+    volumes:
+      - ./lawManagementFrontend:/app

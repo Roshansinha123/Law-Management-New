@@ -1,0 +1,92 @@
+[
+    {
+      "Case ID": "C001",
+      "Client Name": "John Doe",
+      "Case Type": "Divorce",
+      "Status": "Pending",
+      "Lawyer Assigned": "Sarah Johnson",
+      "Last Hearing Date": "2024-06-15",
+      "Next Hearing Date": "2024-07-10"
+    },
+    {
+      "Case ID": "C002",
+      "Client Name": "Emily Smith",
+      "Case Type": "Property Dispute",
+      "Status": "In Progress",
+      "Lawyer Assigned": "Michael Clark",
+      "Last Hearing Date": "2024-05-20",
+      "Next Hearing Date": "2024-06-25"
+    },
+    {
+      "Case ID": "C003",
+      "Client Name": "Robert Brown",
+      "Case Type": "Criminal Defense",
+      "Status": "Closed",
+      "Lawyer Assigned": "Jessica Lee",
+      "Last Hearing Date": "2024-04-18",
+      "Next Hearing Date": "N/A"
+    },
+    {
+      "Case ID": "C004",
+      "Client Name": "Sophia White",
+      "Case Type": "Employment Dispute",
+      "Status": "Pending",
+      "Lawyer Assigned": "David Wilson",
+      "Last Hearing Date": "2024-03-12",
+      "Next Hearing Date": "2024-04-15"
+    },
+    {
+      "Case ID": "C005",
+      "Client Name": "Liam Garcia",
+      "Case Type": "Contract Dispute",
+      "Status": "In Progress",
+      "Lawyer Assigned": "Olivia Martinez",
+      "Last Hearing Date": "2024-07-01",
+      "Next Hearing Date": "2024-08-05"
+    },
+    {
+      "Case ID": "C006",
+      "Client Name": "Emma Johnson",
+      "Case Type": "Family Law",
+      "Status": "Pending",
+      "Lawyer Assigned": "William Brown",
+      "Last Hearing Date": "2024-06-05",
+      "Next Hearing Date": "2024-07-12"
+    },
+    {
+      "Case ID": "C007",
+      "Client Name": "Mason Lee",
+      "Case Type": "Civil Litigation",
+      "Status": "Closed",
+      "Lawyer Assigned": "Sophia Miller",
+      "Last Hearing Date": "2024-02-28",
+      "Next Hearing Date": "N/A"
+    },
+    {
+      "Case ID": "C008",
+      "Client Name": "Isabella Taylor",
+      "Case Type": "Tax Dispute",
+      "Status": "Pending",
+      "Lawyer Assigned": "Ethan White",
+      "Last Hearing Date": "2024-05-10",
+      "Next Hearing Date": "2024-06-14"
+    },
+    {
+      "Case ID": "C009",
+      "Client Name": "Noah Harris",
+      "Case Type": "Real Estate",
+      "Status": "In Progress",
+      "Lawyer Assigned": "Ava Adams",
+      "Last Hearing Date": "2024-07-03",
+      "Next Hearing Date": "2024-08-07"
+    },
+    {
+      "Case ID": "C010",
+      "Client Name": "Charlotte Wilson",
+      "Case Type": "Personal Injury",
+      "Status": "Closed",
+      "Lawyer Assigned": "James Walker",
+      "Last Hearing Date": "2024-04-22",
+      "Next Hearing Date": "N/A"
+    }
+  ]
